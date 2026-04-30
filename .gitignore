@@ -1,0 +1,11 @@
+*.p8
+*.pub
+snowflake_rsa_key*
+*.pyc
+__pycache__/
+.venv/
+download_from_stage.py
+save_all.py
+*.log
+.DS_Store
+Thumbs.db
